@@ -37,7 +37,7 @@
     "@types/pdf-parse": "^1.1.5",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "eslint": "^9",
+    "eslint": "^10",
     "eslint-config-next": "15.4.6",
     "jest": "^30.5.2",
     "tailwindcss": "^4",
